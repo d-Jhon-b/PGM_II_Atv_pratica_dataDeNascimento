@@ -40,6 +40,14 @@ Para manter a organização e seguir as boas práticas recomendadas na atividade
 4. Inicie o servidor do Expo executando o comando: npx expo start
     - ` npm start ` 
 5. Pressione a tecla "a" no terminal para abrir o aplicativo no emulador do Android Studio.
-    
+
 ---
+
+## Como executar de forma remota(Snack)
+
+1. Certifique-se de ter acesso a internet.
+2. Acesse o link:
+    - ` https://snack.expo.dev/@d-jhon-b/atividadedatadenascimento_final?platform=web `
+
+    
 Autor: Jhon Deyvid Quispe Mamani
